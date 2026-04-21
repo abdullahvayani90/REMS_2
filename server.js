@@ -11,7 +11,7 @@ app.use(express.static(__dirname));
 
 const dbConfig = {
     user: "SYSTEM",       
-    password: "system123",   
+    password: "system123",  
     connectString: "localhost:1521/XE"  
 };
 

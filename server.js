@@ -1,19 +1,21 @@
 const express = require('express');
 const cors = require('cors');
 const oracledb = require('oracledb');
+const path = require('path'); // YEH LINE ADD KARNI HAI
 
 const app = express();
 app.use(cors()); 
 app.use(express.json()); 
 
-// Yeh line Node ko batati hai ke is folder ki saari HTML/CSS/JS files ko browser par dikhana hai
-app.use(express.static(__dirname));
+// SECURITY FIX: Ab sirf 'public' folder ki files browser mein dikhengi, aapka backend code nahi.
+app.use(express.static(path.join(__dirname, 'public')));
 
 const dbConfig = {
     user: "SYSTEM",       
     password: "system123",  
     connectString: "localhost:1521/XE"  
 };
+
 
 // ==========================================
 // SMART HELPER: Prevent Duplicate Customers

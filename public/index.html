@@ -5,7 +5,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>REMS  Admin Login</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="page-login">
   <main class="login-container">
@@ -36,7 +36,12 @@
 
       <div id="loginError" class="error-msg" aria-live="polite" hidden></div>
     </section>
+<div id="loginError" class="error-msg" aria-live="polite" hidden></div>
+    </section>
 
+    <p style="text-align: center; color: #777; margin-top: 20px;">&copy; <span id="year"></span> REMS. All rights reserved.</p>
+
+  </main>
   </main>
 
   <script>
@@ -45,7 +50,7 @@
   </script>
 
   <!-- Main application logic (shared across pages) -->
-  <script src="app.js"></script>
+  <script src="js/app.js"></script> 
 
   <script>
     // Login handling (delegates to functions in app.js if present)
